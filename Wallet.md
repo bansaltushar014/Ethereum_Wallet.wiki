@@ -57,4 +57,10 @@ This file has `sendTransaction` which helps to create transactions. It takes the
 * Broadcast the transaction
 
 
-### For More understanding about Wallets visit [this](https://github.com/ethereumbook/ethereumbook/blob/develop/05wallets.asciidoc)
+## How to Contribute
+
+* Do the setup in your local machine
+* Got any enhancement idea? Create issue :) 
+
+
+### For more understanding about wallets visit [this](https://github.com/ethereumbook/ethereumbook/blob/develop/05wallets.asciidoc)
